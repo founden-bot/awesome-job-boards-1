@@ -216,4 +216,5 @@ A curated list of awesome niche job boards.
 ## Various
 * [WorkInGreen.jobs](https://workingreen.jobs/) - Greentech related jobs
 * [ClimateTechList](https://www.climatetechlist.com/) - Comprehensive aggregator of 30,000+ job openings from 1,000 climate tech/clean energy companies' job boards, updated daily
+* [SpaceJobs.Now](https://spacejobs.now/) - Aerospace, defense, propulsion, satellite, and space-engineering job board indexing 17,500+ live roles directly from 216 space employers' career pages, updated daily, with posted pay, internship, and security-clearance filters
 * [FoundRole](https://www.foundrole.com/) – AI-powered job search platform and job application tracker for knowledge workers.
